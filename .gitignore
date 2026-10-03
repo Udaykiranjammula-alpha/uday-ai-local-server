@@ -1,0 +1,43 @@
+# Large Language Model Weights and Binaries
+*.gguf
+*.bin
+*.safetensors
+*.onnx
+models/
+weights/
+
+# Build artifacts & compiled binaries
+build/
+bin/
+*.o
+*.a
+*.so
+*.dylib
+llama-server
+llama-cli
+
+# Android & Termux environment artifacts
+.bash_history
+.termux/
+*.apk
+
+# Logs and runtime dumps
+*.log
+npm-debug.log*
+yarn-debug.log*
+
+# Editor and OS system files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python / Scratch caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
