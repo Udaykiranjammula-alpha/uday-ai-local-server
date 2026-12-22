@@ -1,5 +1,10 @@
 # UDAY AI — Local LLM Server on Android
 
+## [Interactive preview](https://udaykiranjammula-alpha.github.io/uday-ai-local-server/)
+
+Use `python server/live_view.py four.jsonl` on a Tk desktop to watch first-token delay in an accessible growing UTF-8 log. Import the finished file on the site to review records. Six host tests passed. Performance on the Redmi remains unverified.
+
+
 ![Android](https://img.shields.io/badge/Platform-Android-3DDC84?style=flat&logo=android&logoColor=white)
 ![Termux](https://img.shields.io/badge/Environment-Termux-black?style=flat&logo=gnubash&logoColor=white)
 ![llama.cpp](https://img.shields.io/badge/Inference-llama.cpp-blue?style=flat)
