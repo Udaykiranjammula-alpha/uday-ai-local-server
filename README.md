@@ -387,3 +387,7 @@ In Termux with Python 3 installed, run `HOST=127.0.0.1 THREADS=4 bash server/sta
 For an isolated interactive client run `python server/adaptive.py`. It owns port 18081 and defaults to four threads. To opt into experimental switching, supply a JSON file path with min_available_mb and optionally sensor (a readable temperature path) and max_millidegrees. Only enable this after testing both configurations on your device. Three readings and a cooldown guard switches. Requests wait in memory during reload. Closing the client discards pending work. The existing browser UI is separate.
 
 Run `python -m unittest discover -s server` for queue and report tests. Device performance remains unverified.
+
+### Optional Android resource telemetry
+
+Pass `--pid PID` to the benchmark for process CPU usage and lifetime peak resident memory. One full CPU core equals 100%. Pass `--sensor PATH` for start and end temperatures from a readable millidegree sensor. Unavailable measurements are null. Local paths and process identifiers are omitted from reports.
